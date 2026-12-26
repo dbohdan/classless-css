@@ -290,6 +290,14 @@ website = ""
 screenshots = ["ridge.css-light.png", "ridge.css-dark.png"]
 tags = ["classless"]
 
+["Sada CSS"]
+demo = "https://peteti-avinash.github.io/sada-css/"
+github = "peteti-avinash/sada-css"
+note = "Pico.css 2.1.1 plus bug fixes. Pico.css itself is no longer maintained."
+website = ""
+screenshots = ["sada-css.png"]
+tags = ["classless"]
+
 [sakura]
 demo = "https://oxal.org/projects/sakura/demo/"
 github = "oxalorg/sakura"

@@ -43,6 +43,7 @@ This is useful, for example, in prototyping.
     + [no-class.css](#no-classcss)
     + [Pico.css](#picocss)
     + [ridge.css](#ridgecss)
+    + [Sada CSS](#sada-css)
     + [sakura](#sakura)
     + [shadcn-classless (Nandaleio)](#shadcn-classless-nandaleio)
     + [Simple.css](#simplecss)
@@ -521,6 +522,21 @@ This is useful, for example, in prototyping.
 
 [![ridge.css-light.png](thumbnail/ridge.css-light.png)](screenshot/ridge.css-light.png)
 [![ridge.css-dark.png](thumbnail/ridge.css-dark.png)](screenshot/ridge.css-dark.png)
+
+
+### Sada CSS
+
+Pico.css 2.1.1 plus bug fixes. Pico.css itself is no longer maintained.
+
+- [Repository](https://github.com/peteti-avinash/sada-css)
+  ![GitHub stars](https://img.shields.io/github/stars/peteti-avinash/sada-css?style=flat-square)
+  ![GitHub contributors](https://img.shields.io/github/contributors-anon/peteti-avinash/sada-css?style=flat-square)
+  ![Last commit](https://img.shields.io/github/last-commit/peteti-avinash/sada-css?style=flat-square)
+  ![GitHub open issues](https://img.shields.io/github/issues-raw/peteti-avinash/sada-css?style=flat-square)
+  ![GitHub closed issues](https://img.shields.io/github/issues-closed-raw/peteti-avinash/sada-css?style=flat-square)
+- [Demo](https://peteti-avinash.github.io/sada-css/)
+
+[![sada-css.png](thumbnail/sada-css.png)](screenshot/sada-css.png)
 
 
 ### sakura
